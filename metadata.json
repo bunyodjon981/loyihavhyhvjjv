@@ -1,0 +1,6 @@
+{
+  "name": "Godot Craft",
+  "description": "Godot Engine uchun 2D/3D o'yin yaratish, Sketchfab modellari yuklash, kod tahrirlash va sinovdan o'tkazish studiyasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
